@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Jalapeno">
+  <title>Jalapeno</title>
+  <circle cx="80" cy="80" r="72" fill="#efe2cd" />
+  <circle cx="80" cy="80" r="66" fill="#fdf7ec" />
+  <g transform="translate(80 62) rotate(-12) scale(1.35)"><circle r="10" fill="#5ba03c" /><circle r="10" fill="none" stroke="#3f7827" stroke-width="1.4" /><circle r="5" fill="#e7f2cf" /><path d="M -3 -3 l 6 6 M 3 -3 l -6 6" stroke="#5ba03c" stroke-width="1.6" stroke-linecap="round" /></g><g transform="translate(54 100) rotate(24) scale(1.05)"><circle r="10" fill="#5ba03c" /><circle r="10" fill="none" stroke="#3f7827" stroke-width="1.4" /><circle r="5" fill="#e7f2cf" /><path d="M -3 -3 l 6 6 M 3 -3 l -6 6" stroke="#5ba03c" stroke-width="1.6" stroke-linecap="round" /></g><g transform="translate(106 100) rotate(-30) scale(1.05)"><circle r="10" fill="#5ba03c" /><circle r="10" fill="none" stroke="#3f7827" stroke-width="1.4" /><circle r="5" fill="#e7f2cf" /><path d="M -3 -3 l 6 6 M 3 -3 l -6 6" stroke="#5ba03c" stroke-width="1.6" stroke-linecap="round" /></g>
+</svg>

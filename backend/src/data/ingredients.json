@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "pepperoni",
+    "name": "Pepperoni",
+    "price": 110,
+    "category": "nonveg",
+    "image": "/art/ingredients/pepperoni.svg"
+  },
+  {
+    "slug": "chicken",
+    "name": "Chicken",
+    "price": 60,
+    "category": "nonveg",
+    "image": "/art/ingredients/chicken.svg"
+  },
+  {
+    "slug": "chicken-sausage",
+    "name": "Chicken Sausage",
+    "price": 70,
+    "category": "nonveg",
+    "image": "/art/ingredients/chicken-sausage.svg"
+  },
+  {
+    "slug": "mushroom",
+    "name": "Mushroom",
+    "price": 35,
+    "category": "veg",
+    "image": "/art/ingredients/mushroom.svg"
+  },
+  {
+    "slug": "black-beans",
+    "name": "Black Beans",
+    "price": 45,
+    "category": "veg",
+    "image": "/art/ingredients/black-beans.svg"
+  },
+  {
+    "slug": "black-olive",
+    "name": "Black Olive",
+    "price": 40,
+    "category": "veg",
+    "image": "/art/ingredients/black-olive.svg"
+  },
+  {
+    "slug": "green-olive",
+    "name": "Green Olive",
+    "price": 50,
+    "category": "veg",
+    "image": "/art/ingredients/green-olive.svg"
+  },
+  {
+    "slug": "jalapeno",
+    "name": "Jalapeno",
+    "price": 45,
+    "category": "veg",
+    "image": "/art/ingredients/jalapeno.svg"
+  },
+  {
+    "slug": "tomato",
+    "name": "Tomato",
+    "price": 20,
+    "category": "veg",
+    "image": "/art/ingredients/tomato.svg"
+  },
+  {
+    "slug": "red-paprika",
+    "name": "Red Paprika",
+    "price": 30,
+    "category": "veg",
+    "image": "/art/ingredients/red-paprika.svg"
+  },
+  {
+    "slug": "paneer",
+    "name": "Paneer",
+    "price": 45,
+    "category": "veg",
+    "image": "/art/ingredients/paneer.svg"
+  },
+  {
+    "slug": "fried-onion",
+    "name": "Fried Onion",
+    "price": 18,
+    "category": "veg",
+    "image": "/art/ingredients/fried-onion.svg"
+  },
+  {
+    "slug": "capsicum",
+    "name": "Capsicum",
+    "price": 15,
+    "category": "veg",
+    "image": "/art/ingredients/capsicum.svg"
+  },
+  {
+    "slug": "sweet-corn",
+    "name": "Sweet Corn",
+    "price": 38,
+    "category": "veg",
+    "image": "/art/ingredients/sweet-corn.svg"
+  },
+  {
+    "slug": "extra-cheese",
+    "name": "Extra Cheese",
+    "price": 55,
+    "category": "veg",
+    "image": "/art/ingredients/extra-cheese.svg"
+  }
+]

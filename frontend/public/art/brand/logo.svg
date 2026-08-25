@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Pizzeria logo">
+  <title>Pizzeria</title>
+  <circle cx="60" cy="60" r="58" fill="#1c1917" />
+  <circle cx="60" cy="60" r="50" fill="#e2a24c" />
+  <path d="M 60 18 L 96 84 A 40 40 0 0 1 24 84 Z" fill="#f3c983" />
+  <path d="M 60 28 L 88 80 A 32 32 0 0 1 32 80 Z" fill="#f5cb62" />
+  <circle cx="60" cy="60" r="6" fill="#c93b2c" />
+  <circle cx="46" cy="74" r="5" fill="#c93b2c" />
+  <circle cx="74" cy="74" r="5" fill="#c93b2c" />
+  <circle cx="60" cy="80" r="4" fill="#4f9b52" />
+</svg>

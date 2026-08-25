@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Tomato">
+  <title>Tomato</title>
+  <circle cx="80" cy="80" r="72" fill="#efe2cd" />
+  <circle cx="80" cy="80" r="66" fill="#fdf7ec" />
+  <g transform="translate(80 62) rotate(-12) scale(1.35)"><circle r="13" fill="#d94b3d" /><circle r="13" fill="none" stroke="#ab3226" stroke-width="1.6" /><circle r="9" fill="#ef8a7c" /><path d="M 0 -9 v 18 M -9 0 h 18" stroke="#d94b3d" stroke-width="2.4" stroke-linecap="round" /></g><g transform="translate(54 100) rotate(24) scale(1.05)"><circle r="13" fill="#d94b3d" /><circle r="13" fill="none" stroke="#ab3226" stroke-width="1.6" /><circle r="9" fill="#ef8a7c" /><path d="M 0 -9 v 18 M -9 0 h 18" stroke="#d94b3d" stroke-width="2.4" stroke-linecap="round" /></g><g transform="translate(106 100) rotate(-30) scale(1.05)"><circle r="13" fill="#d94b3d" /><circle r="13" fill="none" stroke="#ab3226" stroke-width="1.6" /><circle r="9" fill="#ef8a7c" /><path d="M 0 -9 v 18 M -9 0 h 18" stroke="#d94b3d" stroke-width="2.4" stroke-linecap="round" /></g>
+</svg>

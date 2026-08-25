@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" role="img" aria-label="A chef holding a pizza beside a stone oven">
+  <title>Our chefs at the oven</title>
+  <rect width="520" height="360" rx="18" fill="#f6ede0" />
+  <g transform="translate(376 120)">
+    <path d="M -84 150 v -104 a 84 84 0 0 1 168 0 v 104 z" fill="#c9b49a" />
+    <path d="M -60 150 v -92 a 60 60 0 0 1 120 0 v 92 z" fill="#8a7360" />
+    <path d="M -40 150 v -76 a 40 40 0 0 1 80 0 v 76 z" fill="#3a2f27" />
+    <path d="M -22 150 q 4 -34 22 -34 q 18 0 22 34 z" fill="#f08a2c" opacity="0.9" />
+    <circle cx="0" cy="132" r="10" fill="#ffd06a" />
+  </g>
+  <g transform="translate(170 118)">
+    <path d="M -46 44 q 0 -30 46 -30 q 46 0 46 30 v 108 h -92 z" fill="#fbfbfb" />
+    <path d="M -46 96 h 92" stroke="#e3e0d8" stroke-width="4" />
+    <circle cx="0" cy="-4" r="34" fill="#e8b98f" />
+    <path d="M -34 -12 q 0 -26 34 -26 q 34 0 34 26 z" fill="#3a2f27" />
+    <path d="M -40 -22 q -6 -34 20 -30 q 8 -16 22 -6 q 20 -10 24 12 q 22 4 12 24 z" fill="#ffffff" />
+    <circle cx="-12" cy="0" r="3.4" fill="#3a2f27" />
+    <circle cx="12" cy="0" r="3.4" fill="#3a2f27" />
+    <path d="M -10 14 q 10 8 20 0" stroke="#3a2f27" stroke-width="3" fill="none" stroke-linecap="round" />
+    <path d="M 40 60 l 76 -28" stroke="#c9a06a" stroke-width="10" stroke-linecap="round" />
+    <circle cx="128" cy="26" r="26" fill="#e2a24c" />
+    <circle cx="128" cy="26" r="19" fill="#f5cb62" />
+    <circle cx="122" cy="20" r="4" fill="#c93b2c" />
+    <circle cx="134" cy="32" r="4" fill="#c93b2c" />
+  </g>
+</svg>

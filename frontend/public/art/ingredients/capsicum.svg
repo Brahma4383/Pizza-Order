@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Capsicum">
+  <title>Capsicum</title>
+  <circle cx="80" cy="80" r="72" fill="#efe2cd" />
+  <circle cx="80" cy="80" r="66" fill="#fdf7ec" />
+  <g transform="translate(80 62) rotate(-12) scale(1.35)"><circle r="12" fill="#4f9b52" /><circle r="12" fill="none" stroke="#3a7a3d" stroke-width="1.4" /><circle r="6.5" fill="#fdf7ec" /><path d="M -12 0 h 5 M 12 0 h -5 M 0 -12 v 5" stroke="#3a7a3d" stroke-width="1.6" /></g><g transform="translate(54 100) rotate(24) scale(1.05)"><circle r="12" fill="#4f9b52" /><circle r="12" fill="none" stroke="#3a7a3d" stroke-width="1.4" /><circle r="6.5" fill="#fdf7ec" /><path d="M -12 0 h 5 M 12 0 h -5 M 0 -12 v 5" stroke="#3a7a3d" stroke-width="1.6" /></g><g transform="translate(106 100) rotate(-30) scale(1.05)"><circle r="12" fill="#4f9b52" /><circle r="12" fill="none" stroke="#3a7a3d" stroke-width="1.4" /><circle r="6.5" fill="#fdf7ec" /><path d="M -12 0 h 5 M 12 0 h -5 M 0 -12 v 5" stroke="#3a7a3d" stroke-width="1.6" /></g>
+</svg>

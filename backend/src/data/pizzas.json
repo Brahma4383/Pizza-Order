@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "margherita-classic",
+    "name": "Margherita Classic",
+    "description": "The one that started it all. Hand-stretched dough, slow-cooked tomato sauce and a generous blanket of mozzarella.",
+    "price": 199,
+    "category": "veg",
+    "image": "/art/pizzas/margherita-classic.svg",
+    "base": "Hand Tossed",
+    "ingredients": [
+      "Pizza dough",
+      "Tomato sauce",
+      "Mozzarella",
+      "Pizza seasoning"
+    ],
+    "toppings": [
+      "Tomato",
+      "Extra cheese"
+    ],
+    "popular": true
+  },
+  {
+    "slug": "paneer-tikka-twist",
+    "name": "Paneer Tikka Twist",
+    "description": "A popular Italian pizza flavoured with marinated tikka sauce and hand-cubed paneer.",
+    "price": 290,
+    "category": "veg",
+    "image": "/art/pizzas/paneer-tikka-twist.svg",
+    "base": "Hand Tossed",
+    "ingredients": [
+      "Pizza dough",
+      "Tikka sauce",
+      "Pizza sauce seasoning",
+      "Mozzarella"
+    ],
+    "toppings": [
+      "Paneer",
+      "Fried onion",
+      "Green olive",
+      "Capsicum",
+      "Red paprika"
+    ],
+    "popular": true
+  },
+  {
+    "slug": "veggie-supreme",
+    "name": "Veggie Supreme",
+    "description": "Deep dish base flavoured with crushed garlic, layered with multiple herbs and topped with sweet corn.",
+    "price": 310,
+    "category": "veg",
+    "image": "/art/pizzas/veggie-supreme.svg",
+    "base": "Deep Dish",
+    "ingredients": [
+      "Deep dish mix",
+      "Pizza sauce",
+      "Garlic herbs",
+      "Mozzarella",
+      "Flavoured butter"
+    ],
+    "toppings": [
+      "Fried onion",
+      "Sweet corn",
+      "Mushroom",
+      "Capsicum",
+      "Black olive"
+    ],
+    "popular": true
+  },
+  {
+    "slug": "farmhouse-delight",
+    "name": "Farmhouse Delight",
+    "description": "Garden vegetables on a herbed tomato base. Crunchy, colourful and never heavy.",
+    "price": 335,
+    "category": "veg",
+    "image": "/art/pizzas/farmhouse-delight.svg",
+    "base": "Thin Crust",
+    "ingredients": [
+      "Pizza dough",
+      "Pizza sauce",
+      "Mozzarella",
+      "Italian herbs"
+    ],
+    "toppings": [
+      "Mushroom",
+      "Capsicum",
+      "Tomato",
+      "Fried onion",
+      "Black olive"
+    ],
+    "popular": false
+  },
+  {
+    "slug": "peri-peri-paneer",
+    "name": "Peri Peri Paneer",
+    "description": "Fiery peri peri rub on cottage cheese, cooled down with sweet corn and a double cheese finish.",
+    "price": 320,
+    "category": "veg",
+    "image": "/art/pizzas/peri-peri-paneer.svg",
+    "base": "Cheese Burst",
+    "ingredients": [
+      "Pizza dough",
+      "Peri peri sauce",
+      "Mozzarella",
+      "Cheddar blend"
+    ],
+    "toppings": [
+      "Paneer",
+      "Red paprika",
+      "Jalapeno",
+      "Sweet corn"
+    ],
+    "popular": false
+  },
+  {
+    "slug": "corn-olive-fiesta",
+    "name": "Corn & Olive Fiesta",
+    "description": "Golden sweet corn and twin olives over a light tomato base. Our most ordered afternoon pizza.",
+    "price": 265,
+    "category": "veg",
+    "image": "/art/pizzas/corn-olive-fiesta.svg",
+    "base": "Thin Crust",
+    "ingredients": [
+      "Pizza dough",
+      "Pizza sauce",
+      "Mozzarella",
+      "Oregano"
+    ],
+    "toppings": [
+      "Sweet corn",
+      "Black olive",
+      "Green olive",
+      "Capsicum"
+    ],
+    "popular": false
+  },
+  {
+    "slug": "chicken-italiano",
+    "name": "Chicken Italiano",
+    "description": "A popular Italian pizza flavoured with a light sugary taste and a creamy, cinnamon-brushed finish.",
+    "price": 350,
+    "category": "nonveg",
+    "image": "/art/pizzas/chicken-italiano.svg",
+    "base": "Deep Dish",
+    "ingredients": [
+      "Deep dish mix",
+      "Pizza sauce",
+      "Cinnamon blend",
+      "Mozzarella",
+      "Plain butter"
+    ],
+    "toppings": [
+      "Pepperoni",
+      "Chicken sausage",
+      "Mushroom",
+      "Capsicum",
+      "Black beans"
+    ],
+    "popular": true
+  },
+  {
+    "slug": "triple-chicken-feast",
+    "name": "Triple Chicken Feast",
+    "description": "A unique Greek dressing topped with chicken keema and hand-rolled meat balls. Three cuts of chicken in one bite.",
+    "price": 400,
+    "category": "nonveg",
+    "image": "/art/pizzas/triple-chicken-feast.svg",
+    "base": "Low Carb",
+    "ingredients": [
+      "Low carb dough",
+      "Pizza sauce",
+      "Greek dressing",
+      "Mozzarella",
+      "Cajun spice"
+    ],
+    "toppings": [
+      "Chicken",
+      "Fried onion",
+      "Chicken sausage",
+      "Capsicum",
+      "Sweet corn"
+    ],
+    "popular": true
+  },
+  {
+    "slug": "smoky-barbeque-chicken",
+    "name": "Smoky Barbeque Chicken",
+    "description": "Slow smoked barbeque sauce, charred onion and pulled chicken on a spongy hand tossed base.",
+    "price": 420,
+    "category": "nonveg",
+    "image": "/art/pizzas/smoky-barbeque-chicken.svg",
+    "base": "Hand Tossed",
+    "ingredients": [
+      "Pizza dough",
+      "BBQ sauce",
+      "Mozzarella",
+      "Flavoured butter"
+    ],
+    "toppings": [
+      "Chicken",
+      "Fried onion",
+      "Jalapeno",
+      "Red paprika"
+    ],
+    "popular": false
+  },
+  {
+    "slug": "ultimate-chicken-loaded",
+    "name": "Ultimate Chicken Loaded",
+    "description": "Flavoured with BBQ sauce and flavoured butter. A spongy base that carries five toppings without giving up.",
+    "price": 625,
+    "category": "nonveg",
+    "image": "/art/pizzas/ultimate-chicken-loaded.svg",
+    "base": "Deep Dish",
+    "ingredients": [
+      "Deep dish mix",
+      "Pizza sauce",
+      "BBQ sauce",
+      "Cajun spice",
+      "Flavoured butter"
+    ],
+    "toppings": [
+      "Pepperoni",
+      "Fried onion",
+      "Chicken",
+      "Chicken sausage",
+      "Mushroom"
+    ],
+    "popular": true
+  }
+]

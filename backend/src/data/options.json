@@ -1,0 +1,19 @@
+{
+  "basePrice": 149,
+  "sizes": [
+    { "slug": "regular", "name": "Regular", "inches": 7, "multiplier": 1, "serves": "Serves 1" },
+    { "slug": "medium", "name": "Medium", "inches": 10, "multiplier": 1.5, "serves": "Serves 2" },
+    { "slug": "large", "name": "Large", "inches": 13, "multiplier": 2, "serves": "Serves 4" }
+  ],
+  "crusts": [
+    { "slug": "thin-crust", "name": "Thin Crust", "price": 0, "description": "Crisp, light and folds without a fight." },
+    { "slug": "hand-tossed", "name": "Hand Tossed", "price": 40, "description": "Soft inside, golden outside. The everyday one." },
+    { "slug": "cheese-burst", "name": "Cheese Burst", "price": 90, "description": "A molten mozzarella core sealed inside the base." }
+  ],
+  "charges": {
+    "deliveryFee": 40,
+    "freeDeliveryAbove": 500,
+    "taxRatePercent": 5,
+    "taxLabel": "GST (5%)"
+  }
+}

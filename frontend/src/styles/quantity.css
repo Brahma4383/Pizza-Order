@@ -1,0 +1,54 @@
+.quantity {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.quantity-button {
+  width: 34px;
+  height: 34px;
+  border: none;
+  background: var(--cream-deep);
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.quantity-button:hover:not(:disabled) {
+  background: var(--amber);
+}
+
+.quantity-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.quantity-value {
+  width: 44px;
+  height: 34px;
+  border: none;
+  text-align: center;
+  font: inherit;
+  font-weight: 700;
+  color: var(--ink);
+  background: transparent;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.quantity-value::-webkit-outer-spin-button,
+.quantity-value::-webkit-inner-spin-button {
+  appearance: none;
+  margin: 0;
+}
+
+.quantity-value:focus {
+  outline: none;
+  background: var(--amber-wash);
+}

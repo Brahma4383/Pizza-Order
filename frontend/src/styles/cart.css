@@ -1,0 +1,245 @@
+.cart-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.cart-lines {
+  padding: 0.5rem 0 0;
+}
+
+.cart-line {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) auto auto auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem clamp(1rem, 3vw, 1.5rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.cart-line:last-child {
+  border-bottom: none;
+}
+
+.cart-line img {
+  width: 64px;
+  height: 64px;
+}
+
+.cart-line-info h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.02rem;
+  margin: 0 0 0.15rem;
+}
+
+.cart-line-meta {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-faint);
+}
+
+.cart-line-toppings {
+  margin: 0.15rem 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.cart-line-total {
+  margin: 0;
+  min-width: 92px;
+  text-align: right;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.cart-line-remove {
+  border: none;
+  background: none;
+  color: var(--ink-faint);
+  cursor: pointer;
+  padding: 0.35rem;
+  border-radius: var(--radius-sm);
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.cart-line-remove:hover {
+  color: var(--tomato);
+  background: var(--tomato-wash);
+}
+
+.cart-lines-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem clamp(1rem, 3vw, 1.5rem);
+  background: var(--cream-deep);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+}
+
+.cart-subtotal {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.cart-subtotal strong {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+}
+
+/* bill */
+
+.cart-aside {
+  position: sticky;
+  top: calc(var(--header-height) + 16px);
+}
+
+.bill-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.bill-head h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.bill-updating {
+  font-size: 0.75rem;
+  color: var(--amber-dark);
+  font-weight: 600;
+}
+
+.bill-lines {
+  margin: 0;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+}
+
+.bill-lines div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--ink-soft);
+}
+
+.bill-lines dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.bill-lines .bill-subtotal {
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.bill-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0.9rem 0 0;
+  padding-top: 0.9rem;
+  border-top: 1px dashed var(--line);
+  font-weight: 600;
+}
+
+.bill-total strong {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+}
+
+.bill-placeholder,
+.bill-error {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-faint);
+}
+
+.bill-error {
+  color: var(--tomato);
+  font-weight: 600;
+}
+
+.bill-actions {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 900px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-aside {
+    position: static;
+  }
+}
+
+@media (max-width: 640px) {
+  .cart-line {
+    grid-template-columns: 56px minmax(0, 1fr) auto;
+    row-gap: 0.85rem;
+    column-gap: 0.85rem;
+  }
+
+  .cart-line img {
+    width: 56px;
+    height: 56px;
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .cart-line-info {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .cart-line-remove {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: start;
+    justify-self: end;
+  }
+
+  .cart-line .quantity {
+    grid-column: 1 / 3;
+    grid-row: 2;
+    justify-self: start;
+  }
+
+  .cart-line-total {
+    grid-column: 3;
+    grid-row: 2;
+    min-width: 0;
+  }
+}
+
+/* cart heading sits inside the box, like the reference */
+.cart-title {
+  font-size: 2.2rem;
+  margin: 0 0 4px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.bill-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.bill-actions .btn {
+  width: 100%;
+}

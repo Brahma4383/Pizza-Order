@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" width="260" height="200" role="img" aria-label="An empty pizza box">
+  <title>Empty cart</title>
+  <path d="M 40 70 h 180 l 16 96 a 8 8 0 0 1 -8 9 H 32 a 8 8 0 0 1 -8 -9 z" fill="#e2c9a4" />
+  <path d="M 40 70 h 180 l -12 -34 a 8 8 0 0 0 -8 -6 H 60 a 8 8 0 0 0 -8 6 z" fill="#f0dcb8" />
+  <path d="M 74 116 h 112" stroke="#c9a97a" stroke-width="8" stroke-linecap="round" />
+  <circle cx="130" cy="150" r="8" fill="#c9a97a" />
+</svg>

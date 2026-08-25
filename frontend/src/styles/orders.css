@@ -1,0 +1,125 @@
+.page-title {
+  font-size: 2.4rem;
+  margin: 0 0 24px;
+}
+
+.order-list {
+  display: grid;
+  gap: 18px;
+}
+
+.order-card {
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.order-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.order-card-head h2 {
+  font-size: 1.1rem;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+.order-card-date {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-faint);
+}
+
+.order-card-head-right {
+  text-align: right;
+}
+
+.order-status {
+  display: inline-block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 3px 9px;
+  background: var(--basil-wash);
+  color: var(--basil);
+  border-radius: 3px;
+}
+
+.order-card-total {
+  margin: 6px 0 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.order-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.order-items li {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.order-items img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+.order-item-name {
+  margin: 0;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.order-item-meta {
+  margin: 3px 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.order-item-price {
+  margin: 0;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.order-card-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 12px 20px;
+  font-size: 0.83rem;
+  color: var(--ink-faint);
+  background: var(--cream);
+}
+
+@media (max-width: 640px) {
+  .order-items li {
+    grid-template-columns: 48px 1fr;
+    grid-template-areas: 'img info' 'price price';
+  }
+
+  .order-items img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .order-item-price {
+    text-align: right;
+  }
+}

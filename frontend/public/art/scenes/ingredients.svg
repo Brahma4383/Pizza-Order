@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" role="img" aria-label="Fresh dough, tomatoes, peppers and herbs laid out on a dark prep board">
+  <title>Fresh ingredients on a prep board</title>
+  <rect width="520" height="360" rx="18" fill="#2a2422" />
+  <g opacity="0.1" stroke="#f5e9d8" stroke-width="2">
+    <path d="M 0 90 H 520 M 0 180 H 520 M 0 270 H 520" />
+  </g>
+  <g transform="translate(150 190)">
+    <ellipse cx="0" cy="72" rx="112" ry="16" fill="#000000" opacity="0.25" />
+    <circle r="86" fill="#f0dcb8" />
+    <circle r="86" fill="none" stroke="#d9c093" stroke-width="4" />
+    <ellipse cx="-26" cy="-24" rx="24" ry="16" fill="#fbf1dc" opacity="0.7" />
+  </g>
+  <g transform="translate(360 120)">
+    <circle r="42" fill="#d94b3d" />
+    <circle r="30" fill="#ef8a7c" opacity="0.5" />
+    <path d="M -6 -40 q 8 -12 14 -4 q 8 -8 10 2" fill="none" stroke="#4f8b3c" stroke-width="6" stroke-linecap="round" />
+  </g>
+  <g transform="translate(438 232)">
+    <path d="M -34 0 q 0 -40 34 -40 q 34 0 34 40 q 0 34 -34 34 q -34 0 -34 -34 z" fill="#4f9b52" />
+    <path d="M 0 -40 v -14" stroke="#356d38" stroke-width="8" stroke-linecap="round" />
+  </g>
+  <g transform="translate(300 268)">
+    <ellipse rx="46" ry="20" fill="#f6c72e" />
+    <path d="M -34 0 h 68 M -30 -8 h 60 M -30 8 h 60" stroke="#d3a112" stroke-width="4" stroke-linecap="round" />
+  </g>
+  <g transform="translate(70 76)" fill="#4f8b3c">
+    <path d="M 0 0 q 26 -22 46 4 q -26 22 -46 -4 z" />
+    <path d="M 52 26 q 26 -22 46 4 q -26 22 -46 -4 z" opacity="0.8" />
+  </g>
+</svg>

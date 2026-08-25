@@ -1,0 +1,15 @@
+export const palette = {
+  crustEdge: '#e2a24c',
+  crustEdgeDark: '#c07a2c',
+  crustEdgeLight: '#f0bd74',
+  dough: '#f3c983',
+  sauce: '#c33a22',
+  sauceDark: '#a52d18',
+  cheese: '#f5cb62',
+  cheeseLight: '#fadf94',
+  cheeseDeep: '#e8ae3c',
+  char: '#7a4a1d',
+  plate: '#fdf7ec',
+  plateRim: '#efe2cd',
+  ink: '#1f1a17',
+};

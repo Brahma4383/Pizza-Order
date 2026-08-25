@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="Black Beans">
+  <title>Black Beans</title>
+  <circle cx="80" cy="80" r="72" fill="#efe2cd" />
+  <circle cx="80" cy="80" r="66" fill="#fdf7ec" />
+  <g transform="translate(80 62) rotate(-12) scale(1.35)"><ellipse rx="9" ry="6" fill="#3c2b23" /><ellipse rx="9" ry="6" fill="none" stroke="#241813" stroke-width="1.2" /><ellipse cx="-2.5" cy="-1.8" rx="2.6" ry="1.4" fill="#6b5245" opacity="0.8" /></g><g transform="translate(54 100) rotate(24) scale(1.05)"><ellipse rx="9" ry="6" fill="#3c2b23" /><ellipse rx="9" ry="6" fill="none" stroke="#241813" stroke-width="1.2" /><ellipse cx="-2.5" cy="-1.8" rx="2.6" ry="1.4" fill="#6b5245" opacity="0.8" /></g><g transform="translate(106 100) rotate(-30) scale(1.05)"><ellipse rx="9" ry="6" fill="#3c2b23" /><ellipse rx="9" ry="6" fill="none" stroke="#241813" stroke-width="1.2" /><ellipse cx="-2.5" cy="-1.8" rx="2.6" ry="1.4" fill="#6b5245" opacity="0.8" /></g>
+</svg>

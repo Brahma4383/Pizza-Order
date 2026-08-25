@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" width="520" height="360" role="img" aria-label="A kitchen timer set to forty five minutes">
+  <title>45 minute delivery promise</title>
+  <rect width="520" height="360" rx="18" fill="#fff6e6" />
+  <g transform="translate(178 196)">
+    <ellipse cx="0" cy="104" rx="108" ry="14" fill="#1f1a17" opacity="0.08" />
+    <circle r="98" fill="#e8e2d8" />
+    <circle r="88" fill="#fbf8f2" />
+    <path d="M 0 -88 A 88 88 0 0 1 76 44 L 0 0 Z" fill="#e8552f" opacity="0.9" />
+    <circle r="10" fill="#3a2f27" />
+    <g stroke="#3a2f27" stroke-width="4" stroke-linecap="round">
+      <path d="M 0 -80 v 12" />
+      <path d="M 0 80 v -12" />
+      <path d="M -80 0 h 12" />
+      <path d="M 80 0 h -12" />
+    </g>
+    <rect x="-14" y="-116" width="28" height="20" rx="6" fill="#3a2f27" />
+  </g>
+  <g transform="translate(316 176)" fill="#3a2f27" font-family="Georgia, 'Times New Roman', serif">
+    <text x="0" y="0" font-size="56" font-weight="700">45</text>
+    <text x="0" y="36" font-size="23">minutes</text>
+    <text x="0" y="66" font-size="15" opacity="0.7">oven to doorstep</text>
+  </g>
+</svg>

@@ -1,0 +1,272 @@
+.build-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.build-main {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.build-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.build-section-title {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.build-section-head .build-section-title {
+  margin-bottom: 1rem;
+}
+
+.build-section-note {
+  margin: 0 0 1rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--amber-dark);
+}
+
+/* radio option cards */
+
+.option-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+
+.option-card {
+  position: relative;
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.option-card:hover {
+  border-color: var(--amber);
+}
+
+.option-card input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.option-card:focus-within {
+  box-shadow: 0 0 0 3px var(--amber-wash);
+  border-color: var(--amber);
+}
+
+.option-card.is-active {
+  border-color: var(--amber);
+  background: var(--amber-wash);
+}
+
+.option-card-title {
+  font-weight: 700;
+}
+
+.option-card-meta {
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+}
+
+.option-card-price {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--amber-dark);
+}
+
+/* ingredient list */
+.build-head {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 28px;
+}
+
+.build-head h1 {
+  font-size: 2.6rem;
+  margin: 0 0 10px;
+}
+
+.build-head p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.ingredient-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-bottom: 0;
+}
+
+.ingredient-list li {
+  border-bottom: 1px solid var(--line);
+}
+
+.ingredient-row {
+  display: grid;
+  grid-template-columns: 90px 1fr 90px 60px;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.ingredient-row:hover {
+  background: var(--cream);
+}
+
+.ingredient-row.is-active {
+  background: var(--amber-wash);
+}
+
+.ingredient-row img {
+  width: 74px;
+  height: 74px;
+  object-fit: cover;
+  justify-self: center;
+}
+
+.ingredient-name {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 600;
+}
+
+.ingredient-price {
+  font-weight: 700;
+  text-align: right;
+}
+
+.ingredient-row input[type='checkbox'] {
+  width: 17px;
+  height: 17px;
+  justify-self: end;
+  accent-color: var(--amber-dark);
+  cursor: pointer;
+}
+
+.ingredient-action {
+  display: none;
+}
+
+@media (max-width: 560px) {
+  .ingredient-row {
+    grid-template-columns: 60px 1fr auto 34px;
+    gap: 10px;
+    padding: 8px 10px;
+  }
+
+  .ingredient-row img {
+    width: 52px;
+    height: 52px;
+  }
+}
+
+/* summary */
+
+.build-summary {
+  position: sticky;
+  top: calc(var(--header-height) + 16px);
+}
+
+.build-summary-inner {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.build-summary-art {
+  width: 130px;
+  margin-inline: auto;
+}
+
+.build-summary h2 {
+  font-size: 1.15rem;
+  text-align: center;
+  margin-bottom: 0.25rem;
+}
+
+.summary-lines {
+  margin: 0;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.summary-lines div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--ink-soft);
+}
+
+.summary-lines dt {
+  min-width: 0;
+}
+
+.summary-lines dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  flex: none;
+}
+
+.summary-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--line);
+  font-weight: 600;
+}
+
+.summary-total strong {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+}
+
+.summary-hint {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-faint);
+  text-align: center;
+}
+
+.summary-actions {
+  display: grid;
+  gap: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .build-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .build-summary {
+    position: static;
+    order: -1;
+  }
+
+  .build-summary-art {
+    display: none;
+  }
+}
